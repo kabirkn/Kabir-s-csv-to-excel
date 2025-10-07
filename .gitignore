@@ -1,0 +1,75 @@
+# ==============================
+# Python + Tkinter Project .gitignore
+# ==============================
+
+# --- Python compiled files ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environment directories ---
+venv/
+env/
+.venv/
+ENV/
+.env/
+venv.bak/
+
+# --- IDE / Editor settings ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- OS-specific files ---
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# --- Jupyter / temporary notebooks ---
+*.ipynb_checkpoints
+
+# --- Logs and cache ---
+*.log
+*.tmp
+*.bak
+*.swp
+.cache/
+*.db
+
+# --- Data and output files ---
+*.csv
+*.xlsx
+*.xls
+*.json
+*.xml
+
+# --- Tkinter temporary UI cache ---
+*.tcl
+*.tk
+
+# --- Distribution / packaging ---
+build/
+dist/
+*.egg-info/
+*.spec
+
+# --- Backup and miscellaneous ---
+*.old
+*.orig
+*.zip
+*.tar
+*.gz
+
+# ==============================
+# End of .gitignore
+# ==============================
